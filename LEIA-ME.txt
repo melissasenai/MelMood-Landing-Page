@@ -1,0 +1,21 @@
+MELMOOD — LANDING PAGE CACHOS EM HARMONIA
+
+ARQUIVOS
+- index.html: estrutura da landing page
+- style.css: identidade visual e responsividade
+- script.js: validação do formulário e liberação do e-book
+- Cachos-em-Harmonia-MelMood.pdf: e-book montado a partir das 9 páginas fornecidas
+- assets/: páginas originais do e-book e guia de identidade
+
+COMO TESTAR
+1. Extraia o ZIP mantendo a pasta assets e o PDF na mesma pasta de index.html.
+2. Abra index.html no navegador.
+3. Preencha nome e pelo menos um contato, resolva a soma e marque a concordância.
+4. O botão libera o PDF localmente.
+
+IMPORTANTE SOBRE A CAPTAÇÃO
+Os arquivos originais continham um formulário preparado para Google Apps Script, mas a URL de integração estava vazia. Como não foram fornecidos endpoint, planilha ou política de privacidade, esta versão NÃO envia nem armazena os dados: ela valida o formulário e libera o PDF no navegador. Antes de usar campanhas reais, conecte um serviço de captação e publique uma política de privacidade adequada. Não coloque chaves privadas no JavaScript do navegador.
+
+PERSONALIZAÇÃO
+A paleta foi adaptada ao guia MelMood:
+Vinho Mood #5A0F3D · Rosa Pêssego #F48FB1 · Verde Menta #A7D7C5 · Amarelo Sol #F9D56E · Creme #FFF7ED.
